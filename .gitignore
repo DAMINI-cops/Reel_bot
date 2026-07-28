@@ -1,0 +1,19 @@
+# --- Secrets: NEVER commit these ---
+_env
+.env
+session.json
+
+# --- Runtime state / local data ---
+reacted.json
+tempCodeRunnerFile.py
+
+# --- Python ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# --- OS / editor junk ---
+.DS_Store
+.vscode/
